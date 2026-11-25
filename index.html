@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Guide Camp Nairobi</title>
+<meta name="description" content="Guide Camp / Movement Leading Academy, Nairobi, 30 November to 4 December 2026. Workbook, run sheets, schedule and tool cards.">
+<meta name="theme-color" content="#1b2a4a">
+<meta name="robots" content="noindex, nofollow">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Guide Camp">
+<link rel="preload" href="fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="topbar">
+  <button class="back" id="backBtn" hidden aria-label="Back"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button>
+  <div class="title" id="topTitle">Guide Camp Nairobi</div>
+  <button class="role-pill" id="rolePill" hidden>Participant</button>
+</header>
+<main id="main"><p class="empty">Loading the guide…</p></main>
+<div class="timerbar" id="timer" hidden role="timer" aria-live="off">
+  <div class="t-step" id="tStep"></div>
+  <div class="t-clock" id="tClock">0:00</div>
+  <button id="tPause" aria-label="Pause"></button>
+  <button id="tNext" aria-label="Next step"></button>
+  <button id="tStop" aria-label="Stop timer"></button>
+</div>
+<nav class="tabs" id="tabs" aria-label="Sections"></nav>
+<script src="app.js"></script>
+</body>
+</html>
