@@ -1,5 +1,5 @@
-/* Guide Camp Nairobi service worker. Version f22a57c998 */
-const CORE = 'gc-core-f22a57c998';
+/* Guide Camp Nairobi service worker. Version 0fadef2716 */
+const CORE = 'gc-core-0fadef2716';
 const CARDS = 'gc-cards';
 const ASSETS = [
  "./",
